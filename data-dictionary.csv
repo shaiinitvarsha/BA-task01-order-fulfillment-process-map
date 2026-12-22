@@ -1,0 +1,6 @@
+field,example,meaning_or_unit
+order_id,ORDER-0001,Synthetic identifier; preserve as text
+stage,processing,Stage; fictional practice value
+elapsed_hours,5,Elapsed hours; fictional practice value
+owner,Team B,Owner; fictional practice value
+exception,none,Exception; fictional practice value

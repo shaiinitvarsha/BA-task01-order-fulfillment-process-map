@@ -1,0 +1,161 @@
+order_id,stage,elapsed_hours,owner,exception
+ORDER-0001,processing,5,Team B,none
+ORDER-0002,received,13,Team A,none
+ORDER-0003,processing,14,Team C,none
+ORDER-0004,shipped,18,Team C,delayed
+ORDER-0005,received,10,Team C,delayed
+ORDER-0006,processing,5,Team A,none
+ORDER-0007,received,2,Team B,missing detail
+ORDER-0008,received,15,Team C,missing detail
+ORDER-0009,processing,12,Team A,none
+ORDER-0010,processing,15,Team C,none
+ORDER-0011,shipped,18,Team C,none
+ORDER-0012,shipped,11,Team C,delayed
+ORDER-0013,shipped,2,Team B,delayed
+ORDER-0014,shipped,10,Team B,none
+ORDER-0015,processing,9,Team A,delayed
+ORDER-0016,processing,20,Team A,none
+ORDER-0017,processing,18,Team A,none
+ORDER-0018,received,10,Team A,delayed
+ORDER-0019,shipped,16,Team B,delayed
+ORDER-0020,received,12,Team C,delayed
+ORDER-0021,complete,11,Team A,missing detail
+ORDER-0022,processing,11,Team C,missing detail
+ORDER-0023,processing,7,Team C,none
+ORDER-0024,shipped,13,Team B,missing detail
+ORDER-0025,processing,18,Team C,delayed
+ORDER-0026,received,8,Team B,delayed
+ORDER-0027,complete,1,Team C,none
+ORDER-0028,received,5,Team B,delayed
+ORDER-0029,complete,10,Team A,none
+ORDER-0030,shipped,9,Team C,missing detail
+ORDER-0031,shipped,2,Team A,delayed
+ORDER-0032,processing,11,Team C,none
+ORDER-0033,processing,12,Team C,delayed
+ORDER-0034,shipped,14,Team B,none
+ORDER-0035,complete,3,Team C,none
+ORDER-0036,received,11,Team B,delayed
+ORDER-0037,received,2,Team A,missing detail
+ORDER-0038,shipped,18,Team A,missing detail
+ORDER-0039,shipped,15,Team A,none
+ORDER-0040,shipped,12,Team C,none
+ORDER-0041,complete,13,Team B,delayed
+ORDER-0042,processing,1,Team A,none
+ORDER-0043,processing,19,Team B,missing detail
+ORDER-0044,processing,2,Team A,delayed
+ORDER-0045,complete,14,Team A,missing detail
+ORDER-0046,received,7,Team B,missing detail
+ORDER-0047,received,20,Team A,delayed
+ORDER-0048,received,16,Team B,none
+ORDER-0049,received,2,Team A,missing detail
+ORDER-0050,processing,1,Team B,none
+ORDER-0051,shipped,16,Team A,none
+ORDER-0052,processing,17,Team C,missing detail
+ORDER-0053,complete,15,Team A,none
+ORDER-0054,shipped,17,Team A,missing detail
+ORDER-0055,shipped,20,Team C,missing detail
+ORDER-0056,processing,2,Team A,missing detail
+ORDER-0057,received,19,Team A,missing detail
+ORDER-0058,complete,1,Team C,missing detail
+ORDER-0059,shipped,13,Team A,missing detail
+ORDER-0060,processing,7,Team B,delayed
+ORDER-0061,shipped,10,Team B,missing detail
+ORDER-0062,complete,14,Team A,none
+ORDER-0063,complete,6,Team B,missing detail
+ORDER-0064,processing,6,Team A,delayed
+ORDER-0065,shipped,13,Team A,delayed
+ORDER-0066,received,18,Team A,delayed
+ORDER-0067,processing,1,Team C,none
+ORDER-0068,received,2,Team B,missing detail
+ORDER-0069,complete,19,Team B,missing detail
+ORDER-0070,processing,12,Team B,missing detail
+ORDER-0071,received,2,Team A,missing detail
+ORDER-0072,complete,5,Team B,missing detail
+ORDER-0073,received,6,Team B,missing detail
+ORDER-0074,received,1,Team B,delayed
+ORDER-0075,complete,7,Team C,missing detail
+ORDER-0076,shipped,6,Team A,missing detail
+ORDER-0077,received,20,Team A,missing detail
+ORDER-0078,processing,12,Team A,missing detail
+ORDER-0079,shipped,5,Team B,missing detail
+ORDER-0080,shipped,3,Team B,none
+ORDER-0081,received,18,Team A,missing detail
+ORDER-0082,processing,11,Team B,delayed
+ORDER-0083,shipped,17,Team A,missing detail
+ORDER-0084,received,12,Team B,delayed
+ORDER-0085,complete,11,Team B,delayed
+ORDER-0086,shipped,11,Team B,delayed
+ORDER-0087,shipped,8,Team C,none
+ORDER-0088,shipped,13,Team A,missing detail
+ORDER-0089,complete,15,Team B,missing detail
+ORDER-0090,shipped,12,Team B,delayed
+ORDER-0091,received,8,Team A,delayed
+ORDER-0092,shipped,14,Team C,missing detail
+ORDER-0093,complete,19,Team A,none
+ORDER-0094,complete,16,Team B,missing detail
+ORDER-0095,shipped,6,Team A,delayed
+ORDER-0096,shipped,3,Team B,delayed
+ORDER-0097,received,16,Team B,missing detail
+ORDER-0098,shipped,3,Team C,none
+ORDER-0099,complete,10,Team C,delayed
+ORDER-0100,received,4,Team B,delayed
+ORDER-0101,shipped,11,Team B,delayed
+ORDER-0102,processing,7,Team A,missing detail
+ORDER-0103,received,15,Team A,delayed
+ORDER-0104,processing,1,Team B,none
+ORDER-0105,complete,2,Team A,delayed
+ORDER-0106,shipped,8,Team B,delayed
+ORDER-0107,complete,19,Team A,delayed
+ORDER-0108,shipped,19,Team B,none
+ORDER-0109,complete,4,Team B,missing detail
+ORDER-0110,complete,16,Team B,delayed
+ORDER-0111,processing,2,Team C,none
+ORDER-0112,shipped,2,Team A,none
+ORDER-0113,received,8,Team A,delayed
+ORDER-0114,complete,15,Team C,missing detail
+ORDER-0115,processing,15,Team B,none
+ORDER-0116,processing,15,Team A,missing detail
+ORDER-0117,complete,16,Team B,none
+ORDER-0118,received,17,Team A,missing detail
+ORDER-0119,complete,7,Team C,missing detail
+ORDER-0120,received,16,Team C,missing detail
+ORDER-0121,complete,3,Team B,delayed
+ORDER-0122,shipped,6,Team A,missing detail
+ORDER-0123,received,14,Team A,missing detail
+ORDER-0124,complete,5,Team C,missing detail
+ORDER-0125,shipped,10,Team B,delayed
+ORDER-0126,received,12,Team B,delayed
+ORDER-0127,complete,8,Team C,none
+ORDER-0128,complete,2,Team B,delayed
+ORDER-0129,complete,18,Team A,none
+ORDER-0130,shipped,11,Team C,missing detail
+ORDER-0131,complete,16,Team A,delayed
+ORDER-0132,complete,13,Team B,delayed
+ORDER-0133,received,19,Team B,missing detail
+ORDER-0134,processing,17,Team C,none
+ORDER-0135,processing,18,Team C,none
+ORDER-0136,received,9,Team B,delayed
+ORDER-0137,received,20,Team C,none
+ORDER-0138,complete,10,Team B,missing detail
+ORDER-0139,processing,3,Team C,none
+ORDER-0140,processing,15,Team C,none
+ORDER-0141,processing,19,Team C,none
+ORDER-0142,shipped,17,Team C,none
+ORDER-0143,shipped,12,Team A,delayed
+ORDER-0144,complete,13,Team A,none
+ORDER-0145,shipped,8,Team A,none
+ORDER-0146,complete,5,Team A,delayed
+ORDER-0147,received,20,Team C,none
+ORDER-0148,complete,2,Team B,none
+ORDER-0149,processing,10,Team A,none
+ORDER-0150,received,10,Team C,delayed
+ORDER-0151,shipped,2,Team B,delayed
+ORDER-0152,shipped,9,Team B,none
+ORDER-0153,processing,6,Team C,delayed
+ORDER-0154,shipped,12,Team C,none
+ORDER-0155,complete,2,Team C,none
+ORDER-0156,complete,9,Team A,none
+ORDER-0157,processing,12,Team C,none
+ORDER-0158,processing,20,Team B,delayed
+ORDER-0159,received,19,Team A,delayed
+ORDER-0160,processing,12,Team C,none

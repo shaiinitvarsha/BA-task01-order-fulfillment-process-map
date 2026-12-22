@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,no issues,no issues,PASS,output/evidence/T01.log
+T02,Missing or empty input,missing elapsed_hours,missing elapsed_hours,PASS,output/evidence/T02.log
+T03,Constraint violation,elapsed_hours must be a number >= 0,elapsed_hours must be a number >= 0,PASS,output/evidence/T03.log
